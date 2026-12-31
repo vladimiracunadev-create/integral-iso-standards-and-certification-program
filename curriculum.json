@@ -1,0 +1,2040 @@
+[
+  {
+    "id": "B01",
+    "title": "Fundamentos de normalización y certificación",
+    "standard": "ISO / evaluación de la conformidad",
+    "first": 1,
+    "last": 7,
+    "lessons": [
+      {
+        "id": "C0001",
+        "number": 1,
+        "title": "Normalización, estándares y evaluación de conformidad",
+        "status": "desarrollada-inicial",
+        "file": "clases/B01/C0001.md",
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": []
+      },
+      {
+        "id": "C0002",
+        "number": 2,
+        "title": "Normas de requisitos frente a guías y modelos",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0001"
+        ]
+      },
+      {
+        "id": "C0003",
+        "number": 3,
+        "title": "Certificación de sistemas, productos y personas",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0002"
+        ]
+      },
+      {
+        "id": "C0004",
+        "number": 4,
+        "title": "Acreditación, alcance y verificación de credenciales",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0003"
+        ]
+      },
+      {
+        "id": "C0005",
+        "number": 5,
+        "title": "Lectura del catálogo oficial y control de ediciones",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0004"
+        ]
+      },
+      {
+        "id": "C0006",
+        "number": 6,
+        "title": "Ética, propiedad intelectual y uso legítimo de normas",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0005"
+        ]
+      },
+      {
+        "id": "C0007",
+        "number": 7,
+        "title": "Diagnóstico inicial y plan personal de certificación",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0006"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "B02",
+    "title": "Sistemas de gestión e implementación",
+    "standard": "Estructura armonizada / PDCA",
+    "first": 8,
+    "last": 17,
+    "lessons": [
+      {
+        "id": "C0008",
+        "number": 8,
+        "title": "Arquitectura de un sistema de gestión y ciclo PDCA",
+        "status": "desarrollada-inicial",
+        "file": "clases/B02/C0008.md",
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0007"
+        ]
+      },
+      {
+        "id": "C0009",
+        "number": 9,
+        "title": "Contexto, partes interesadas y límites",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0008"
+        ]
+      },
+      {
+        "id": "C0010",
+        "number": 10,
+        "title": "Políticas, objetivos y responsabilidades",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0009"
+        ]
+      },
+      {
+        "id": "C0011",
+        "number": 11,
+        "title": "Planificación basada en riesgos",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0010"
+        ]
+      },
+      {
+        "id": "C0012",
+        "number": 12,
+        "title": "Recursos, competencias y comunicación",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0011"
+        ]
+      },
+      {
+        "id": "C0013",
+        "number": 13,
+        "title": "Información documentada y cambios",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0012"
+        ]
+      },
+      {
+        "id": "C0014",
+        "number": 14,
+        "title": "Controles operacionales y proveedores",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0013"
+        ]
+      },
+      {
+        "id": "C0015",
+        "number": 15,
+        "title": "Indicadores y revisión por dirección",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0014"
+        ]
+      },
+      {
+        "id": "C0016",
+        "number": 16,
+        "title": "No conformidades y mejora continua",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0015"
+        ]
+      },
+      {
+        "id": "C0017",
+        "number": 17,
+        "title": "Plan de implementación y gestión del cambio",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0016"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "B03",
+    "title": "Gestión de riesgos",
+    "standard": "ISO 31000:2018",
+    "first": 18,
+    "last": 26,
+    "lessons": [
+      {
+        "id": "C0018",
+        "number": 18,
+        "title": "Principios y marco de gestión del riesgo",
+        "status": "desarrollada-inicial",
+        "file": "clases/B03/C0018.md",
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0017"
+        ]
+      },
+      {
+        "id": "C0019",
+        "number": 19,
+        "title": "Contexto, apetito, tolerancia y criterios",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0018"
+        ]
+      },
+      {
+        "id": "C0020",
+        "number": 20,
+        "title": "Identificación de escenarios y causas",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0019"
+        ]
+      },
+      {
+        "id": "C0021",
+        "number": 21,
+        "title": "Análisis cualitativo y matrices ordinales",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0020"
+        ]
+      },
+      {
+        "id": "C0022",
+        "number": 22,
+        "title": "Estimación cuantitativa, pérdida esperada e incertidumbre",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0021"
+        ]
+      },
+      {
+        "id": "C0023",
+        "number": 23,
+        "title": "Evaluación y priorización",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0022"
+        ]
+      },
+      {
+        "id": "C0024",
+        "number": 24,
+        "title": "Tratamiento, riesgo residual y aceptación",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0023"
+        ]
+      },
+      {
+        "id": "C0025",
+        "number": 25,
+        "title": "Comunicación, consulta y seguimiento",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0024"
+        ]
+      },
+      {
+        "id": "C0026",
+        "number": 26,
+        "title": "Gobernanza de riesgos y preparación Risk Manager",
+        "status": "planificada",
+        "file": null,
+        "hours": 3,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0025"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "B04",
+    "title": "Seguridad de la información: fundamentos",
+    "standard": "ISO/IEC 27001:2022 / 27002",
+    "first": 27,
+    "last": 36,
+    "lessons": [
+      {
+        "id": "C0027",
+        "number": 27,
+        "title": "SGSI y seguridad de la información",
+        "status": "desarrollada-inicial",
+        "file": "clases/B04/C0027.md",
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0026"
+        ]
+      },
+      {
+        "id": "C0028",
+        "number": 28,
+        "title": "Confidencialidad, integridad y disponibilidad",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0027"
+        ]
+      },
+      {
+        "id": "C0029",
+        "number": 29,
+        "title": "Alcance del SGSI y activos",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0028"
+        ]
+      },
+      {
+        "id": "C0030",
+        "number": 30,
+        "title": "Requisitos y partes interesadas",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0029"
+        ]
+      },
+      {
+        "id": "C0031",
+        "number": 31,
+        "title": "Liderazgo, políticas y objetivos",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0030"
+        ]
+      },
+      {
+        "id": "C0032",
+        "number": 32,
+        "title": "Riesgo de seguridad y criterios de aceptación",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0031"
+        ]
+      },
+      {
+        "id": "C0033",
+        "number": 33,
+        "title": "Tratamiento y declaración de aplicabilidad",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0032"
+        ]
+      },
+      {
+        "id": "C0034",
+        "number": 34,
+        "title": "Panorama de controles organizacionales, humanos, físicos y tecnológicos",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0033"
+        ]
+      },
+      {
+        "id": "C0035",
+        "number": 35,
+        "title": "Evidencias y métricas del SGSI",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0034"
+        ]
+      },
+      {
+        "id": "C0036",
+        "number": 36,
+        "title": "Preparación Foundation",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0035"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "B05",
+    "title": "Seguridad de la información: implementación y liderazgo",
+    "standard": "ISO/IEC 27001:2022",
+    "first": 37,
+    "last": 48,
+    "lessons": [
+      {
+        "id": "C0037",
+        "number": 37,
+        "title": "Diagnóstico de brechas y hoja de ruta",
+        "status": "desarrollada-inicial",
+        "file": "clases/B05/C0037.md",
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0036"
+        ]
+      },
+      {
+        "id": "C0038",
+        "number": 38,
+        "title": "Inventario y clasificación de activos",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0037"
+        ]
+      },
+      {
+        "id": "C0039",
+        "number": 39,
+        "title": "Identidad, privilegios y revisión de accesos",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0038"
+        ]
+      },
+      {
+        "id": "C0040",
+        "number": 40,
+        "title": "Registro, monitoreo y gestión de incidentes",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0039"
+        ]
+      },
+      {
+        "id": "C0041",
+        "number": 41,
+        "title": "Seguridad de desarrollo y cambios",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0040"
+        ]
+      },
+      {
+        "id": "C0042",
+        "number": 42,
+        "title": "Proveedores, nube y contratos",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0041"
+        ]
+      },
+      {
+        "id": "C0043",
+        "number": 43,
+        "title": "Continuidad técnica, recuperación y respaldos",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0042"
+        ]
+      },
+      {
+        "id": "C0044",
+        "number": 44,
+        "title": "Diseño de políticas y capacitación",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0043"
+        ]
+      },
+      {
+        "id": "C0045",
+        "number": 45,
+        "title": "Evidencias, pruebas y métricas",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0044"
+        ]
+      },
+      {
+        "id": "C0046",
+        "number": 46,
+        "title": "Auditoría interna y revisión por dirección",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0045"
+        ]
+      },
+      {
+        "id": "C0047",
+        "number": 47,
+        "title": "Plan correctivo y preparación para certificación",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0046"
+        ]
+      },
+      {
+        "id": "C0048",
+        "number": 48,
+        "title": "Portafolio Lead Implementer",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0047"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "B06",
+    "title": "Riesgo de seguridad avanzado",
+    "standard": "ISO/IEC 27005:2022",
+    "first": 49,
+    "last": 56,
+    "lessons": [
+      {
+        "id": "C0049",
+        "number": 49,
+        "title": "Métodos de evaluación de riesgo del SGSI",
+        "status": "desarrollada-inicial",
+        "file": "clases/B06/C0049.md",
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0048"
+        ]
+      },
+      {
+        "id": "C0050",
+        "number": 50,
+        "title": "Amenazas, vulnerabilidades y consecuencias",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0049"
+        ]
+      },
+      {
+        "id": "C0051",
+        "number": 51,
+        "title": "Escenarios y cadenas de dependencia",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0050"
+        ]
+      },
+      {
+        "id": "C0052",
+        "number": 52,
+        "title": "Modelos de análisis y criterios",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0051"
+        ]
+      },
+      {
+        "id": "C0053",
+        "number": 53,
+        "title": "Riesgo inherente, actual y residual",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0052"
+        ]
+      },
+      {
+        "id": "C0054",
+        "number": 54,
+        "title": "Validación de tratamientos y supuestos",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0053"
+        ]
+      },
+      {
+        "id": "C0055",
+        "number": 55,
+        "title": "Comunicación y registro de decisiones",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0054"
+        ]
+      },
+      {
+        "id": "C0056",
+        "number": 56,
+        "title": "Preparación Information Security Risk Manager",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0055"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "B07",
+    "title": "Gobernanza de IA: fundamentos",
+    "standard": "ISO/IEC 42001:2023",
+    "first": 57,
+    "last": 65,
+    "lessons": [
+      {
+        "id": "C0057",
+        "number": 57,
+        "title": "Sistema de gestión de IA, alcance y roles",
+        "status": "desarrollada-inicial",
+        "file": "clases/B07/C0057.md",
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0056"
+        ]
+      },
+      {
+        "id": "C0058",
+        "number": 58,
+        "title": "Inventario, finalidad y uso previsto",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0057"
+        ]
+      },
+      {
+        "id": "C0059",
+        "number": 59,
+        "title": "Contexto y responsabilidades de IA",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0058"
+        ]
+      },
+      {
+        "id": "C0060",
+        "number": 60,
+        "title": "Política y objetivos de IA responsable",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0059"
+        ]
+      },
+      {
+        "id": "C0061",
+        "number": 61,
+        "title": "Riesgos e impactos sobre personas y sociedad",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0060"
+        ]
+      },
+      {
+        "id": "C0062",
+        "number": 62,
+        "title": "Gobernanza de datos y calidad de entradas",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0061"
+        ]
+      },
+      {
+        "id": "C0063",
+        "number": 63,
+        "title": "Ciclo de vida, supervisión y transparencia",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0062"
+        ]
+      },
+      {
+        "id": "C0064",
+        "number": 64,
+        "title": "Proveedores, uso y dependencias",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0063"
+        ]
+      },
+      {
+        "id": "C0065",
+        "number": 65,
+        "title": "Preparación Foundation de IA",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "fundamentos",
+        "prerequisites": [
+          "C0064"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "B08",
+    "title": "Gobernanza de IA: implementación y auditoría",
+    "standard": "ISO/IEC 42001:2023",
+    "first": 66,
+    "last": 77,
+    "lessons": [
+      {
+        "id": "C0066",
+        "number": 66,
+        "title": "Diagnóstico y plan de implementación SGIA",
+        "status": "desarrollada-inicial",
+        "file": "clases/B08/C0066.md",
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0065"
+        ]
+      },
+      {
+        "id": "C0067",
+        "number": 67,
+        "title": "Evaluación de impactos y grupos afectados",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0066"
+        ]
+      },
+      {
+        "id": "C0068",
+        "number": 68,
+        "title": "Riesgos de IA generativa y controles de uso",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0067"
+        ]
+      },
+      {
+        "id": "C0069",
+        "number": 69,
+        "title": "Evaluación de datos, sesgos y representatividad",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0068"
+        ]
+      },
+      {
+        "id": "C0070",
+        "number": 70,
+        "title": "Evaluación, robustez y criterios de aceptación",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0069"
+        ]
+      },
+      {
+        "id": "C0071",
+        "number": 71,
+        "title": "Trazabilidad, versiones y documentación técnica",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0070"
+        ]
+      },
+      {
+        "id": "C0072",
+        "number": 72,
+        "title": "Supervisión humana, escalamiento y reclamos",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0071"
+        ]
+      },
+      {
+        "id": "C0073",
+        "number": 73,
+        "title": "Monitoreo de desempeño y deriva",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0072"
+        ]
+      },
+      {
+        "id": "C0074",
+        "number": 74,
+        "title": "Gestión de cambios y retiro de modelos",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0073"
+        ]
+      },
+      {
+        "id": "C0075",
+        "number": 75,
+        "title": "Proveedores y evidencias",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0074"
+        ]
+      },
+      {
+        "id": "C0076",
+        "number": 76,
+        "title": "Auditoría y preparación Lead Implementer",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0075"
+        ]
+      },
+      {
+        "id": "C0077",
+        "number": 77,
+        "title": "Preparación Lead Auditor de IA",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0076"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "B09",
+    "title": "Privacidad",
+    "standard": "ISO/IEC 27701:2025",
+    "first": 78,
+    "last": 86,
+    "lessons": [
+      {
+        "id": "C0078",
+        "number": 78,
+        "title": "Sistema de gestión de privacidad y alcance",
+        "status": "desarrollada-inicial",
+        "file": "clases/B09/C0078.md",
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0077"
+        ]
+      },
+      {
+        "id": "C0079",
+        "number": 79,
+        "title": "Inventario de tratamientos y flujos de datos",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0078"
+        ]
+      },
+      {
+        "id": "C0080",
+        "number": 80,
+        "title": "Roles, responsabilidades y terceros",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0079"
+        ]
+      },
+      {
+        "id": "C0081",
+        "number": 81,
+        "title": "Finalidad, minimización y retención",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0080"
+        ]
+      },
+      {
+        "id": "C0082",
+        "number": 82,
+        "title": "Evaluación de riesgos de privacidad",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0081"
+        ]
+      },
+      {
+        "id": "C0083",
+        "number": 83,
+        "title": "Derechos, solicitudes y registro de operaciones",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0082"
+        ]
+      },
+      {
+        "id": "C0084",
+        "number": 84,
+        "title": "Diseño, controles y evidencias",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0083"
+        ]
+      },
+      {
+        "id": "C0085",
+        "number": 85,
+        "title": "Gestión de incidentes y proveedores",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0084"
+        ]
+      },
+      {
+        "id": "C0086",
+        "number": 86,
+        "title": "Auditoría y portafolio de privacidad",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0085"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "B10",
+    "title": "Gestión de servicios TI",
+    "standard": "ISO/IEC 20000-1:2018",
+    "first": 87,
+    "last": 96,
+    "lessons": [
+      {
+        "id": "C0087",
+        "number": 87,
+        "title": "Sistema de gestión de servicios y valor",
+        "status": "desarrollada-inicial",
+        "file": "clases/B10/C0087.md",
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0086"
+        ]
+      },
+      {
+        "id": "C0088",
+        "number": 88,
+        "title": "Catálogo y acuerdos de nivel de servicio",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0087"
+        ]
+      },
+      {
+        "id": "C0089",
+        "number": 89,
+        "title": "Relación con usuarios y proveedores",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0088"
+        ]
+      },
+      {
+        "id": "C0090",
+        "number": 90,
+        "title": "Gestión de incidentes y solicitudes",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0089"
+        ]
+      },
+      {
+        "id": "C0091",
+        "number": 91,
+        "title": "Problemas y análisis de causa",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0090"
+        ]
+      },
+      {
+        "id": "C0092",
+        "number": 92,
+        "title": "Cambios, releases y configuración",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0091"
+        ]
+      },
+      {
+        "id": "C0093",
+        "number": 93,
+        "title": "Capacidad, disponibilidad y continuidad",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0092"
+        ]
+      },
+      {
+        "id": "C0094",
+        "number": 94,
+        "title": "Seguridad y medición de servicios",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0093"
+        ]
+      },
+      {
+        "id": "C0095",
+        "number": 95,
+        "title": "Mejora del servicio",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0094"
+        ]
+      },
+      {
+        "id": "C0096",
+        "number": 96,
+        "title": "Preparación Foundation y Lead Implementer",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0095"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "B11",
+    "title": "Continuidad y resiliencia",
+    "standard": "ISO 22301:2019",
+    "first": 97,
+    "last": 105,
+    "lessons": [
+      {
+        "id": "C0097",
+        "number": 97,
+        "title": "Sistema de gestión de continuidad",
+        "status": "desarrollada-inicial",
+        "file": "clases/B11/C0097.md",
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0096"
+        ]
+      },
+      {
+        "id": "C0098",
+        "number": 98,
+        "title": "Análisis de impacto al negocio y dependencias",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0097"
+        ]
+      },
+      {
+        "id": "C0099",
+        "number": 99,
+        "title": "Objetivos de recuperación RTO y RPO",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0098"
+        ]
+      },
+      {
+        "id": "C0100",
+        "number": 100,
+        "title": "Estrategias de continuidad y recursos",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0099"
+        ]
+      },
+      {
+        "id": "C0101",
+        "number": 101,
+        "title": "Planes y comunicación de crisis",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0100"
+        ]
+      },
+      {
+        "id": "C0102",
+        "number": 102,
+        "title": "Pruebas de recuperación y ejercicios de mesa",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0101"
+        ]
+      },
+      {
+        "id": "C0103",
+        "number": 103,
+        "title": "Evaluación de resultados y mejora",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0102"
+        ]
+      },
+      {
+        "id": "C0104",
+        "number": 104,
+        "title": "Proveedores críticos y continuidad",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0103"
+        ]
+      },
+      {
+        "id": "C0105",
+        "number": 105,
+        "title": "Preparación profesional en continuidad",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0104"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "B12",
+    "title": "Gobierno de TI",
+    "standard": "ISO/IEC 38500:2024",
+    "first": 106,
+    "last": 113,
+    "lessons": [
+      {
+        "id": "C0106",
+        "number": 106,
+        "title": "Gobernanza frente a gestión tecnológica",
+        "status": "desarrollada-inicial",
+        "file": "clases/B12/C0106.md",
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0105"
+        ]
+      },
+      {
+        "id": "C0107",
+        "number": 107,
+        "title": "Principios y responsabilidad de órganos de gobierno",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0106"
+        ]
+      },
+      {
+        "id": "C0108",
+        "number": 108,
+        "title": "Evaluar, dirigir y monitorizar",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0107"
+        ]
+      },
+      {
+        "id": "C0109",
+        "number": 109,
+        "title": "Alineamiento estrategia-negocio-TI",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0108"
+        ]
+      },
+      {
+        "id": "C0110",
+        "number": 110,
+        "title": "Decisiones de inversión y oportunidades",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0109"
+        ]
+      },
+      {
+        "id": "C0111",
+        "number": 111,
+        "title": "Riesgos, cumplimiento y rendición de cuentas",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0110"
+        ]
+      },
+      {
+        "id": "C0112",
+        "number": 112,
+        "title": "Indicadores, comités y portafolio",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0111"
+        ]
+      },
+      {
+        "id": "C0113",
+        "number": 113,
+        "title": "Preparación IT Governance Manager",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0112"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "B13",
+    "title": "Gestión de calidad",
+    "standard": "ISO 9001:2026",
+    "first": 114,
+    "last": 124,
+    "lessons": [
+      {
+        "id": "C0114",
+        "number": 114,
+        "title": "Sistema de gestión de calidad y enfoque por procesos",
+        "status": "desarrollada-inicial",
+        "file": "clases/B13/C0114.md",
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0113"
+        ]
+      },
+      {
+        "id": "C0115",
+        "number": 115,
+        "title": "Clientes, partes interesadas y alcance",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0114"
+        ]
+      },
+      {
+        "id": "C0116",
+        "number": 116,
+        "title": "Liderazgo y objetivos de calidad",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0115"
+        ]
+      },
+      {
+        "id": "C0117",
+        "number": 117,
+        "title": "Riesgos, oportunidades y planificación",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0116"
+        ]
+      },
+      {
+        "id": "C0118",
+        "number": 118,
+        "title": "Competencias e información documentada",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0117"
+        ]
+      },
+      {
+        "id": "C0119",
+        "number": 119,
+        "title": "Diseño, operación y provisión",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0118"
+        ]
+      },
+      {
+        "id": "C0120",
+        "number": 120,
+        "title": "Control de proveedores y salidas no conformes",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0119"
+        ]
+      },
+      {
+        "id": "C0121",
+        "number": 121,
+        "title": "Medición, indicadores y satisfacción",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0120"
+        ]
+      },
+      {
+        "id": "C0122",
+        "number": 122,
+        "title": "Acción correctiva y mejora",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0121"
+        ]
+      },
+      {
+        "id": "C0123",
+        "number": 123,
+        "title": "Gestión de transición desde la edición 2015",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0122"
+        ]
+      },
+      {
+        "id": "C0124",
+        "number": 124,
+        "title": "Preparación auditor e implementador de calidad",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0123"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "B14",
+    "title": "Calidad de software y arquitectura",
+    "standard": "ISO/IEC 25010:2023 / SQuaRE",
+    "first": 125,
+    "last": 133,
+    "lessons": [
+      {
+        "id": "C0125",
+        "number": 125,
+        "title": "Modelo de calidad de producto y su propósito",
+        "status": "desarrollada-inicial",
+        "file": "clases/B14/C0125.md",
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0124"
+        ]
+      },
+      {
+        "id": "C0126",
+        "number": 126,
+        "title": "Requisitos funcionales y atributos de calidad",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0125"
+        ]
+      },
+      {
+        "id": "C0127",
+        "number": 127,
+        "title": "Medición de eficacia y rendimiento",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0126"
+        ]
+      },
+      {
+        "id": "C0128",
+        "number": 128,
+        "title": "Compatibilidad e interacción con usuarios",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0127"
+        ]
+      },
+      {
+        "id": "C0129",
+        "number": 129,
+        "title": "Fiabilidad, seguridad y mantenibilidad",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0128"
+        ]
+      },
+      {
+        "id": "C0130",
+        "number": 130,
+        "title": "Flexibilidad y seguridad operacional según contexto",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0129"
+        ]
+      },
+      {
+        "id": "C0131",
+        "number": 131,
+        "title": "Escenarios medibles de arquitectura",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0130"
+        ]
+      },
+      {
+        "id": "C0132",
+        "number": 132,
+        "title": "Diseño de evaluación y criterios de aceptación",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0131"
+        ]
+      },
+      {
+        "id": "C0133",
+        "number": 133,
+        "title": "Pruebas, trazabilidad y portafolio de calidad",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0132"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "B15",
+    "title": "Auditoría de sistemas de gestión",
+    "standard": "ISO 19011:2026 / ISO/IEC 17021-1:2015",
+    "first": 134,
+    "last": 146,
+    "lessons": [
+      {
+        "id": "C0134",
+        "number": 134,
+        "title": "Fundamentos, principios e independencia de auditoría",
+        "status": "desarrollada-inicial",
+        "file": "clases/B15/C0134.md",
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0133"
+        ]
+      },
+      {
+        "id": "C0135",
+        "number": 135,
+        "title": "Tipos de auditoría y límites de competencia",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0134"
+        ]
+      },
+      {
+        "id": "C0136",
+        "number": 136,
+        "title": "Programa de auditoría basado en riesgos",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0135"
+        ]
+      },
+      {
+        "id": "C0137",
+        "number": 137,
+        "title": "Objetivos, alcance, criterios y plan de auditoría",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0136"
+        ]
+      },
+      {
+        "id": "C0138",
+        "number": 138,
+        "title": "Revisión documental y muestreo",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0137"
+        ]
+      },
+      {
+        "id": "C0139",
+        "number": 139,
+        "title": "Entrevistas, observación y evidencias",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0138"
+        ]
+      },
+      {
+        "id": "C0140",
+        "number": 140,
+        "title": "Trazabilidad y papeles de trabajo",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0139"
+        ]
+      },
+      {
+        "id": "C0141",
+        "number": 141,
+        "title": "Hallazgos y no conformidades",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0140"
+        ]
+      },
+      {
+        "id": "C0142",
+        "number": 142,
+        "title": "Reunión de apertura y cierre",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0141"
+        ]
+      },
+      {
+        "id": "C0143",
+        "number": 143,
+        "title": "Informe y seguimiento de acciones",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0142"
+        ]
+      },
+      {
+        "id": "C0144",
+        "number": 144,
+        "title": "Competencias del auditor y gestión de equipo",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0143"
+        ]
+      },
+      {
+        "id": "C0145",
+        "number": 145,
+        "title": "Simulación auditor interno",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0144"
+        ]
+      },
+      {
+        "id": "C0146",
+        "number": 146,
+        "title": "Simulación auditor líder y revisión independiente",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0145"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "B16",
+    "title": "Sistemas integrados, automatización y certificación",
+    "standard": "GRC / ISO / esquemas de personas",
+    "first": 147,
+    "last": 158,
+    "lessons": [
+      {
+        "id": "C0147",
+        "number": 147,
+        "title": "Arquitectura de sistema de gestión integrado",
+        "status": "desarrollada-inicial",
+        "file": "clases/B16/C0147.md",
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0146"
+        ]
+      },
+      {
+        "id": "C0148",
+        "number": 148,
+        "title": "Mapa de requisitos, controles y evidencias compartidas",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0147"
+        ]
+      },
+      {
+        "id": "C0149",
+        "number": 149,
+        "title": "Métricas integradas y revisión por dirección",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0148"
+        ]
+      },
+      {
+        "id": "C0150",
+        "number": 150,
+        "title": "Compliance as Code y trazabilidad Git",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0149"
+        ]
+      },
+      {
+        "id": "C0151",
+        "number": 151,
+        "title": "Herramientas GRC y modelos de datos",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0150"
+        ]
+      },
+      {
+        "id": "C0152",
+        "number": 152,
+        "title": "Agentes IA con revisión humana y protección de evidencias",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0151"
+        ]
+      },
+      {
+        "id": "C0153",
+        "number": 153,
+        "title": "Caso empresa SaaS de extremo a extremo",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0152"
+        ]
+      },
+      {
+        "id": "C0154",
+        "number": 154,
+        "title": "Caso institución pública con datos y servicios",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0153"
+        ]
+      },
+      {
+        "id": "C0155",
+        "number": 155,
+        "title": "Caso empresa de IA de extremo a extremo",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0154"
+        ]
+      },
+      {
+        "id": "C0156",
+        "number": 156,
+        "title": "Preparación de examen y plan de estudio por brechas",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0155"
+        ]
+      },
+      {
+        "id": "C0157",
+        "number": 157,
+        "title": "Portafolio de experiencia y requisitos de elegibilidad",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0156"
+        ]
+      },
+      {
+        "id": "C0158",
+        "number": 158,
+        "title": "Presentación ejecutiva, revisión independiente y mantenimiento de credenciales",
+        "status": "planificada",
+        "file": null,
+        "hours": 4,
+        "level": "aplicacion-avanzada",
+        "prerequisites": [
+          "C0157"
+        ]
+      }
+    ]
+  }
+]

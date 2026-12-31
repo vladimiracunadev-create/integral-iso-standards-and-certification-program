@@ -1,0 +1,47 @@
+{
+  "id": "servicios",
+  "standard": "ISO/IEC 20000-1",
+  "organization": "MesaTI ficticia",
+  "objective": "Restablecer servicios dentro del SLA",
+  "controls": [
+    {
+      "id": "CTL-01",
+      "criterion": "Informe mensual trazable a tickets",
+      "action": "Medir tiempos, investigar recurrencia y priorizar",
+      "owner": "Responsable del proceso",
+      "evidence_id": "EV-01"
+    },
+    {
+      "id": "CTL-02",
+      "criterion": "Responsable aprueba y documenta la reevaluación",
+      "action": "Revisar la decisión y programar seguimiento",
+      "owner": "Comité de revisión",
+      "evidence_id": "EV-02"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-01",
+      "name": "reporte-sla",
+      "status": "verified",
+      "reviewer": "Revisor independiente simulado"
+    },
+    {
+      "id": "EV-02",
+      "name": "registro-seguimiento",
+      "status": "missing",
+      "reviewer": ""
+    }
+  ],
+  "risks": [
+    {
+      "id": "R-01",
+      "description": "Restablecer servicios dentro del SLA — riesgo de incumplimiento del objetivo",
+      "likelihood": 4,
+      "impact": 4,
+      "residual_likelihood": 2,
+      "residual_impact": 3,
+      "control_id": "CTL-01"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ia",
+  "standard": "ISO/IEC 42001",
+  "organization": "AsistenteCiudadano ficticio",
+  "objective": "Evitar decisiones automatizadas sin supervisión",
+  "controls": [
+    {
+      "id": "CTL-01",
+      "criterion": "Evaluación de impacto y aprobación de versión vigente",
+      "action": "Validar modelo, subgrupos y ruta humana",
+      "owner": "Responsable del proceso",
+      "evidence_id": "EV-01"
+    },
+    {
+      "id": "CTL-02",
+      "criterion": "Responsable aprueba y documenta la reevaluación",
+      "action": "Revisar la decisión y programar seguimiento",
+      "owner": "Comité de revisión",
+      "evidence_id": "EV-02"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-01",
+      "name": "evaluacion-impacto",
+      "status": "verified",
+      "reviewer": "Revisor independiente simulado"
+    },
+    {
+      "id": "EV-02",
+      "name": "registro-seguimiento",
+      "status": "missing",
+      "reviewer": ""
+    }
+  ],
+  "risks": [
+    {
+      "id": "R-01",
+      "description": "Evitar decisiones automatizadas sin supervisión — riesgo de incumplimiento del objetivo",
+      "likelihood": 4,
+      "impact": 5,
+      "residual_likelihood": 2,
+      "residual_impact": 4,
+      "control_id": "CTL-01"
+    }
+  ]
+}

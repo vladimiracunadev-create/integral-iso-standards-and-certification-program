@@ -1,0 +1,626 @@
+[
+  {
+    "id": "Q001",
+    "block": "B01",
+    "question": "Una empresa dice que ISO emitió su certificado. ¿Qué se verifica primero?",
+    "options": [
+      "Organismo emisor, alcance y esquema",
+      "Cantidad de empleados",
+      "Número de páginas de su manual"
+    ],
+    "answer": 0,
+    "explanation": "ISO desarrolla normas; organismos externos certifican.",
+    "level": "fundamentos"
+  },
+  {
+    "id": "Q002",
+    "block": "B01",
+    "question": "¿Qué diferencia una credencial profesional de un diploma de asistencia?",
+    "options": [
+      "Evaluación de competencias según esquema",
+      "Que el diploma sea PDF",
+      "Que se utilice una marca ISO"
+    ],
+    "answer": 0,
+    "explanation": "Asistir no prueba por sí solo las competencias definidas.",
+    "level": "fundamentos"
+  },
+  {
+    "id": "Q003",
+    "block": "B01",
+    "question": "Una guía de riesgos se estudia para una credencial de Risk Manager. ¿Qué certifica la credencial?",
+    "options": [
+      "Competencia de la persona según esquema",
+      "El sistema de la organización automáticamente",
+      "La eliminación de todos los riesgos"
+    ],
+    "answer": 0,
+    "explanation": "Guía y esquema de personas son categorías diferentes.",
+    "level": "fundamentos"
+  },
+  {
+    "id": "Q004",
+    "block": "B02",
+    "question": "Un proceso carece de dueño. ¿Qué acción favorece un sistema de gestión?",
+    "options": [
+      "Asignar responsable, objetivo y medición",
+      "Redactar una política sin asignación",
+      "Esperar la auditoría externa"
+    ],
+    "answer": 0,
+    "explanation": "El sistema necesita responsabilidad operativa y seguimiento.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q005",
+    "block": "B02",
+    "question": "¿Qué actividad corresponde a comprobar en PDCA?",
+    "options": [
+      "Comparar resultados medidos con objetivos",
+      "Fijar objetivos sin medir",
+      "Implementar sin revisión"
+    ],
+    "answer": 0,
+    "explanation": "Comprobar implica evaluar resultados frente a criterios.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q006",
+    "block": "B02",
+    "question": "Una política fue actualizada. ¿Qué demuestra que se aplica?",
+    "options": [
+      "Evidencia de actividades y revisión",
+      "El nombre del archivo",
+      "El tamaño de la política"
+    ],
+    "answer": 0,
+    "explanation": "La existencia documental no asegura funcionamiento.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q007",
+    "block": "B03",
+    "question": "Una escala ordinal 1 a 5 da producto 20. ¿Qué significa?",
+    "options": [
+      "Prioridad según criterios de la matriz",
+      "Probabilidad exacta de 20%",
+      "Pérdida monetaria de 20 unidades"
+    ],
+    "answer": 0,
+    "explanation": "Las escalas ordinales no son estimaciones probabilísticas.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q008",
+    "block": "B03",
+    "question": "El tratamiento deja riesgo remanente. ¿Qué procede?",
+    "options": [
+      "Evaluarlo y gestionar aceptación por autoridad",
+      "Declararlo automáticamente cero",
+      "Eliminar el registro de riesgo"
+    ],
+    "answer": 0,
+    "explanation": "Los riesgos residuales requieren decisión documentada.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q009",
+    "block": "B03",
+    "question": "Si la probabilidad anual es 0,1 y el impacto 1.000 unidades, ¿pérdida esperada simple?",
+    "options": [
+      "100 unidades al año",
+      "10 unidades",
+      "1.100 unidades"
+    ],
+    "answer": 0,
+    "explanation": "Para un escenario con supuestos válidos, 0,1 × 1.000 = 100.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q010",
+    "block": "B04",
+    "question": "¿Qué define un alcance SGSI útil?",
+    "options": [
+      "Límites, activos, procesos e interfaces",
+      "Solo la oficina principal",
+      "Todas las empresas del país"
+    ],
+    "answer": 0,
+    "explanation": "El alcance debe reflejar lo realmente gestionado.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q011",
+    "block": "B04",
+    "question": "¿Qué distingue integridad de confidencialidad?",
+    "options": [
+      "Integridad trata exactitud y cambios; confidencialidad acceso autorizado",
+      "Son idénticas",
+      "Integridad es solo disponibilidad"
+    ],
+    "answer": 0,
+    "explanation": "Son propiedades distintas de protección.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q012",
+    "block": "B04",
+    "question": "¿Para qué sirve una declaración de aplicabilidad?",
+    "options": [
+      "Documentar la selección de controles y justificaciones",
+      "Listar todas las aplicaciones instaladas",
+      "Sustituir las pruebas de controles"
+    ],
+    "answer": 0,
+    "explanation": "La declaración registra decisiones; la eficacia requiere evidencia.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q013",
+    "block": "B05",
+    "question": "Una cuenta administrativa queda activa tras la salida del usuario. ¿Respuesta prioritaria?",
+    "options": [
+      "Revocar según procedimiento, investigar y verificar",
+      "Eliminar el log de accesos",
+      "Esperar una revisión anual"
+    ],
+    "answer": 0,
+    "explanation": "Reducir exposición y revisar el funcionamiento del control.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q014",
+    "block": "B05",
+    "question": "Para verificar revisión periódica de privilegios, ¿mejor evidencia?",
+    "options": [
+      "Registros de revisiones fechadas y decisiones de acceso",
+      "Una captura del inicio de sesión",
+      "Un folleto del fabricante"
+    ],
+    "answer": 0,
+    "explanation": "Múltiples registros trazables permiten evaluar la operación.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q015",
+    "block": "B05",
+    "question": "Un proveedor maneja datos críticos. ¿Qué debe hacerse?",
+    "options": [
+      "Evaluar riesgos, acuerdos y evidencias",
+      "Delegar toda responsabilidad al proveedor",
+      "Excluirlo siempre del alcance"
+    ],
+    "answer": 0,
+    "explanation": "La dependencia de terceros requiere gestión.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q016",
+    "block": "B06",
+    "question": "La restauración nunca se probó. ¿Qué conclusión es razonable?",
+    "options": [
+      "Eficacia de recuperación aún no demostrada",
+      "El riesgo residual es cero",
+      "Los respaldos son inútiles por definición"
+    ],
+    "answer": 0,
+    "explanation": "El ensayo valida si el tratamiento cumple el objetivo.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q017",
+    "block": "B06",
+    "question": "¿Qué hace un escenario de riesgo útil?",
+    "options": [
+      "Vincula evento, condiciones, consecuencia y objetivo",
+      "Usa solo la palabra amenaza",
+      "Lista herramientas sin relación con el objetivo"
+    ],
+    "answer": 0,
+    "explanation": "La relación causal permite diseñar tratamiento.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q018",
+    "block": "B06",
+    "question": "La puntuación residual baja sin nueva evidencia. ¿Qué hacer?",
+    "options": [
+      "Revisar supuestos y justificar la estimación",
+      "Aceptar porque la cifra es menor",
+      "Borrar puntuación anterior"
+    ],
+    "answer": 0,
+    "explanation": "El cambio requiere respaldo y trazabilidad.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q019",
+    "block": "B07",
+    "question": "Un equipo incorpora IA sin inventario. ¿Primer entregable?",
+    "options": [
+      "Registro con propósito, responsable e impacto",
+      "Logo para el modelo",
+      "Certificado automático"
+    ],
+    "answer": 0,
+    "explanation": "Conocer los sistemas precede la gobernanza.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q020",
+    "block": "B07",
+    "question": "¿Qué no demuestra por sí sola una métrica de precisión?",
+    "options": [
+      "Gestión responsable de todo el ciclo de vida",
+      "Rendimiento en el conjunto evaluado",
+      "Resultado de la prueba definida"
+    ],
+    "answer": 0,
+    "explanation": "Una única métrica no cubre riesgos y responsabilidades.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q021",
+    "block": "B07",
+    "question": "Un asistente propone decisiones sensibles. ¿Control adecuado?",
+    "options": [
+      "Supervisión humana y límites de uso",
+      "Eliminar todo registro del proceso",
+      "Asumir que el proveedor responde por todo"
+    ],
+    "answer": 0,
+    "explanation": "Supervisión y controles dependen del contexto y riesgo.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q022",
+    "block": "B08",
+    "question": "Un modelo cambia versión. ¿Qué evidencia vincular?",
+    "options": [
+      "Datos, versión, evaluación y decisión de aprobación",
+      "Nombre comercial solamente",
+      "Fecha de compra del servidor"
+    ],
+    "answer": 0,
+    "explanation": "La trazabilidad conecta versión con evaluación y autorización.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q023",
+    "block": "B08",
+    "question": "Precisión media aumenta pero un grupo empeora. ¿Qué acción?",
+    "options": [
+      "Analizar impacto y criterios, mitigar y decidir",
+      "Ignorar el grupo por el promedio",
+      "Desplegar sin revisión"
+    ],
+    "answer": 0,
+    "explanation": "Las métricas agregadas pueden ocultar efectos relevantes.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q024",
+    "block": "B08",
+    "question": "Una señal de deriva supera un umbral. ¿Qué corresponde?",
+    "options": [
+      "Investigar, escalar y evaluar mitigación o retiro",
+      "Cambiar el umbral sin dejar registro",
+      "Eliminar la señal del tablero"
+    ],
+    "answer": 0,
+    "explanation": "El monitoreo debe activar respuestas gobernadas.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q025",
+    "block": "B09",
+    "question": "Un tratamiento no tiene finalidad clara. ¿Qué conviene?",
+    "options": [
+      "Revisar finalidad, necesidad y autorización",
+      "Guardar indefinidamente por si acaso",
+      "Publicar todos los datos"
+    ],
+    "answer": 0,
+    "explanation": "La gestión de privacidad requiere decisiones justificadas.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q026",
+    "block": "B09",
+    "question": "¿Qué evidencia ayuda a controlar retención?",
+    "options": [
+      "Regla, calendario y registros de ejecución",
+      "Un slogan de privacidad",
+      "La cantidad de discos"
+    ],
+    "answer": 0,
+    "explanation": "Retención exige trazabilidad de la práctica.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q027",
+    "block": "B09",
+    "question": "¿Estar conforme a ISO 27701 prueba por sí solo todas las obligaciones legales?",
+    "options": [
+      "No; revisar requisitos jurídicos aplicables",
+      "Sí siempre",
+      "Sí si el sistema está en la nube"
+    ],
+    "answer": 0,
+    "explanation": "La conformidad normativa y legal no son equivalentes.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q028",
+    "block": "B10",
+    "question": "Un SLA exige resolución de 90% en plazo; 45 de 50 cumplen. ¿Resultado?",
+    "options": [
+      "90%",
+      "45%",
+      "50%"
+    ],
+    "answer": 0,
+    "explanation": "45/50 × 100 = 90%, con universo elegible.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q029",
+    "block": "B10",
+    "question": "Muchos incidentes se repiten. ¿Qué aporta gestión de problemas?",
+    "options": [
+      "Investigar causa y evitar recurrencia",
+      "Cerrar tickets con otro nombre",
+      "Ocultar frecuencia"
+    ],
+    "answer": 0,
+    "explanation": "La gestión de problemas aborda causas y prevención.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q030",
+    "block": "B10",
+    "question": "¿Qué diferencia un catálogo de un SLA?",
+    "options": [
+      "Catálogo describe servicios; SLA acuerdos medibles",
+      "Son el mismo registro",
+      "SLA lista solo servidores"
+    ],
+    "answer": 0,
+    "explanation": "Los artefactos cumplen propósitos diferentes.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q031",
+    "block": "B11",
+    "question": "RTO de 4 h, recuperación observada 5 h. ¿Conclusión?",
+    "options": [
+      "Objetivo no alcanzado en el ejercicio",
+      "Objetivo alcanzado porque recuperó",
+      "RPO equivale a 5 h"
+    ],
+    "answer": 0,
+    "explanation": "Comparar 5 h con objetivo de 4 h.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q032",
+    "block": "B11",
+    "question": "RPO de 15 min. ¿Qué expresa?",
+    "options": [
+      "Punto objetivo de recuperación de datos",
+      "Plazo máximo de comprar hardware",
+      "Tiempo de capacitación"
+    ],
+    "answer": 0,
+    "explanation": "RPO se relaciona con el estado temporal de datos.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q033",
+    "block": "B11",
+    "question": "¿Qué debe incluir un BIA?",
+    "options": [
+      "Impacto y dependencias de actividades prioritarias",
+      "Solo inventario de laptops",
+      "Lista de certificados personales"
+    ],
+    "answer": 0,
+    "explanation": "BIA permite priorizar recuperación del negocio.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q034",
+    "block": "B12",
+    "question": "¿Qué decisión corresponde a gobierno de TI?",
+    "options": [
+      "Orientar inversión con criterios y supervisión",
+      "Ejecutar cada instalación de software",
+      "Resolver personalmente todos los tickets"
+    ],
+    "answer": 0,
+    "explanation": "Gobierno orienta y monitoriza; gestión ejecuta.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q035",
+    "block": "B12",
+    "question": "¿Qué hace útil un indicador al órgano de gobierno?",
+    "options": [
+      "Umbral, periodo, fuente y vínculo con objetivo",
+      "Que tenga muchos colores",
+      "Que mida solo volumen"
+    ],
+    "answer": 0,
+    "explanation": "Permite decidir y revisar.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q036",
+    "block": "B12",
+    "question": "Se aprueba inversión sin considerar alternativas. ¿Cuál es la mejora?",
+    "options": [
+      "Evaluar opciones, riesgos y beneficios antes de decidir",
+      "Ocultar el costo",
+      "Delegar el voto a un software"
+    ],
+    "answer": 0,
+    "explanation": "Gobernar requiere decisiones informadas.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q037",
+    "block": "B13",
+    "question": "Se corrigió un reporte defectuoso. ¿Qué aborda causa de recurrencia?",
+    "options": [
+      "Acción correctiva",
+      "Solo renombrar reporte",
+      "Archivar queja sin análisis"
+    ],
+    "answer": 0,
+    "explanation": "La corrección inmediata no elimina necesariamente causas.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q038",
+    "block": "B13",
+    "question": "¿Cuál indicador requiere denominador explícito?",
+    "options": [
+      "Tasa de entregas conformes",
+      "Título del proceso",
+      "Nombre del dueño"
+    ],
+    "answer": 0,
+    "explanation": "Las tasas permiten comparación con universo definido.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q039",
+    "block": "B13",
+    "question": "Un proveedor entrega material defectuoso. ¿Qué acción apoya calidad?",
+    "options": [
+      "Verificar requisitos, tratar salidas y evaluar proveedor",
+      "Aceptar todos los lotes",
+      "Borrar los registros"
+    ],
+    "answer": 0,
+    "explanation": "La calidad comprende provisión y evaluación.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q040",
+    "block": "B14",
+    "question": "Un requisito dice 'el portal es rápido'. ¿Cómo mejorarlo?",
+    "options": [
+      "Definir latencia, carga, percentil y umbral",
+      "Añadir la palabra muy",
+      "Medir solo diseño visual"
+    ],
+    "answer": 0,
+    "explanation": "Un escenario medible permite comprobar la calidad.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q041",
+    "block": "B14",
+    "question": "¿Qué papel tiene ISO 25010?",
+    "options": [
+      "Modelo de calidad del producto",
+      "Certificación universal de SGSI",
+      "Manual de auditor líder"
+    ],
+    "answer": 0,
+    "explanation": "Organiza propiedades de calidad de producto.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q042",
+    "block": "B14",
+    "question": "Un test pasó con 10 usuarios pero objetivo exige 1.000. ¿Conclusión?",
+    "options": [
+      "No hay evidencia suficiente del objetivo",
+      "Cumplimiento total",
+      "El objetivo debe eliminarse"
+    ],
+    "answer": 0,
+    "explanation": "La condición de prueba debe corresponder al criterio.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q043",
+    "block": "B15",
+    "question": "¿Qué sustenta un hallazgo?",
+    "options": [
+      "Criterio aplicable y evidencia verificable",
+      "Preferencia personal del auditor",
+      "Solo antigüedad del equipo"
+    ],
+    "answer": 0,
+    "explanation": "La auditoría compara evidencia con criterios.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q044",
+    "block": "B15",
+    "question": "Un auditor diseñó el control a revisar. ¿Qué riesgo debe gestionar?",
+    "options": [
+      "Independencia y conflicto de interés",
+      "Color del informe",
+      "Número de reuniones"
+    ],
+    "answer": 0,
+    "explanation": "La imparcialidad es fundamental.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q045",
+    "block": "B15",
+    "question": "Dos fallos en muestra de diez. ¿Qué reportar?",
+    "options": [
+      "Hechos de muestra y límites de inferencia",
+      "Todos los registros fallan",
+      "Ningún registro falla"
+    ],
+    "answer": 0,
+    "explanation": "No extrapolar sin un método adecuado.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q046",
+    "block": "B16",
+    "question": "Una evidencia se reutiliza en varias normas. ¿Qué comprobar?",
+    "options": [
+      "Pertinencia frente a cada criterio",
+      "Que el nombre de las normas coincida",
+      "Que tenga el mismo archivo siempre"
+    ],
+    "answer": 0,
+    "explanation": "Reutilización no implica equivalencia de requisitos.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q047",
+    "block": "B16",
+    "question": "El agente IA afirma conformidad total. ¿Acción?",
+    "options": [
+      "Revisión humana y verificación de evidencia",
+      "Emitir certificado automático",
+      "Eliminar revisión independiente"
+    ],
+    "answer": 0,
+    "explanation": "Los agentes apoyan, no sustituyen evaluación independiente.",
+    "level": "aplicacion"
+  },
+  {
+    "id": "Q048",
+    "block": "B16",
+    "question": "Un curso simulado suma 300 horas. ¿Cuenta automáticamente como experiencia de auditoría real?",
+    "options": [
+      "No; confirmar criterios del esquema y experiencia real",
+      "Sí, sin restricciones",
+      "Sí si se guarda el archivo ZIP"
+    ],
+    "answer": 0,
+    "explanation": "La experiencia profesional requiere condiciones y validación del esquema.",
+    "level": "aplicacion"
+  }
+]

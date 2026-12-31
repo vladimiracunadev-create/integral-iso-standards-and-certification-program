@@ -1,0 +1,47 @@
+{
+  "id": "software",
+  "standard": "ISO/IEC 25010",
+  "organization": "PortalEscolar ficticio",
+  "objective": "Demostrar calidad de producto con medidas",
+  "controls": [
+    {
+      "id": "CTL-01",
+      "criterion": "Informe de pruebas reproducibles",
+      "action": "Probar rendimiento y recuperación con umbrales acordados",
+      "owner": "Responsable del proceso",
+      "evidence_id": "EV-01"
+    },
+    {
+      "id": "CTL-02",
+      "criterion": "Responsable aprueba y documenta la reevaluación",
+      "action": "Revisar la decisión y programar seguimiento",
+      "owner": "Comité de revisión",
+      "evidence_id": "EV-02"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-01",
+      "name": "pruebas-calidad",
+      "status": "verified",
+      "reviewer": "Revisor independiente simulado"
+    },
+    {
+      "id": "EV-02",
+      "name": "registro-seguimiento",
+      "status": "missing",
+      "reviewer": ""
+    }
+  ],
+  "risks": [
+    {
+      "id": "R-01",
+      "description": "Demostrar calidad de producto con medidas — riesgo de incumplimiento del objetivo",
+      "likelihood": 4,
+      "impact": 4,
+      "residual_likelihood": 2,
+      "residual_impact": 3,
+      "control_id": "CTL-01"
+    }
+  ]
+}

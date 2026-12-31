@@ -1,0 +1,6 @@
+[project]
+name = "integral-iso-standards-and-certification-program"
+version = "0.1.0"
+description = "Programa educativo ISO y certificaciones profesionales"
+requires-python = ">=3.10"
+dependencies = []

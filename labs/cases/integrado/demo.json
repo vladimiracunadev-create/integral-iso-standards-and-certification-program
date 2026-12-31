@@ -1,0 +1,47 @@
+{
+  "id": "integrado",
+  "standard": "ISO 9001 / 27001 / 42001",
+  "organization": "Mar de Datos: empresa SaaS ficticia",
+  "objective": "Integrar controles sin perder criterios por norma",
+  "controls": [
+    {
+      "id": "CTL-01",
+      "criterion": "Matriz control–evidencia–criterio revisada",
+      "action": "Rastrear acceso, pruebas de calidad y aprobación IA",
+      "owner": "Responsable del proceso",
+      "evidence_id": "EV-01"
+    },
+    {
+      "id": "CTL-02",
+      "criterion": "Responsable aprueba y documenta la reevaluación",
+      "action": "Revisar la decisión y programar seguimiento",
+      "owner": "Comité de revisión",
+      "evidence_id": "EV-02"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-01",
+      "name": "matriz-integrada",
+      "status": "verified",
+      "reviewer": "Revisor independiente simulado"
+    },
+    {
+      "id": "EV-02",
+      "name": "registro-seguimiento",
+      "status": "missing",
+      "reviewer": ""
+    }
+  ],
+  "risks": [
+    {
+      "id": "R-01",
+      "description": "Integrar controles sin perder criterios por norma — riesgo de incumplimiento del objetivo",
+      "likelihood": 4,
+      "impact": 5,
+      "residual_likelihood": 2,
+      "residual_impact": 4,
+      "control_id": "CTL-01"
+    }
+  ]
+}

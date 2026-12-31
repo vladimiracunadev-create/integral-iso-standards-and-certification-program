@@ -1,0 +1,47 @@
+{
+  "id": "riesgos",
+  "standard": "ISO 31000 / ISO/IEC 27005",
+  "organization": "DatosSur: operador de datos ficticio",
+  "objective": "Mantener integridad y disponibilidad",
+  "controls": [
+    {
+      "id": "CTL-01",
+      "criterion": "Ensayo de restauración aprobado en los últimos 90 días",
+      "action": "Probar restauración de copias y revisar dependencia",
+      "owner": "Responsable del proceso",
+      "evidence_id": "EV-01"
+    },
+    {
+      "id": "CTL-02",
+      "criterion": "Responsable aprueba y documenta la reevaluación",
+      "action": "Revisar la decisión y programar seguimiento",
+      "owner": "Comité de revisión",
+      "evidence_id": "EV-02"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-01",
+      "name": "prueba-restore",
+      "status": "verified",
+      "reviewer": "Revisor independiente simulado"
+    },
+    {
+      "id": "EV-02",
+      "name": "registro-seguimiento",
+      "status": "missing",
+      "reviewer": ""
+    }
+  ],
+  "risks": [
+    {
+      "id": "R-01",
+      "description": "Mantener integridad y disponibilidad — riesgo de incumplimiento del objetivo",
+      "likelihood": 4,
+      "impact": 5,
+      "residual_likelihood": 2,
+      "residual_impact": 4,
+      "control_id": "CTL-01"
+    }
+  ]
+}

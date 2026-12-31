@@ -1,0 +1,47 @@
+{
+  "id": "continuidad",
+  "standard": "ISO 22301",
+  "organization": "PagoSur ficticio",
+  "objective": "Recuperar pagos prioritarios dentro de objetivos",
+  "controls": [
+    {
+      "id": "CTL-01",
+      "criterion": "Bitácora de recuperación y revisión de resultados",
+      "action": "Ejecutar simulacro con BIA y RTO/RPO pactados",
+      "owner": "Responsable del proceso",
+      "evidence_id": "EV-01"
+    },
+    {
+      "id": "CTL-02",
+      "criterion": "Responsable aprueba y documenta la reevaluación",
+      "action": "Revisar la decisión y programar seguimiento",
+      "owner": "Comité de revisión",
+      "evidence_id": "EV-02"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-01",
+      "name": "simulacro-bcp",
+      "status": "verified",
+      "reviewer": "Revisor independiente simulado"
+    },
+    {
+      "id": "EV-02",
+      "name": "registro-seguimiento",
+      "status": "missing",
+      "reviewer": ""
+    }
+  ],
+  "risks": [
+    {
+      "id": "R-01",
+      "description": "Recuperar pagos prioritarios dentro de objetivos — riesgo de incumplimiento del objetivo",
+      "likelihood": 4,
+      "impact": 5,
+      "residual_likelihood": 2,
+      "residual_impact": 4,
+      "control_id": "CTL-01"
+    }
+  ]
+}

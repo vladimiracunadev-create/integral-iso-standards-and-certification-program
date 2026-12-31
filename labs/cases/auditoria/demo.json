@@ -1,0 +1,47 @@
+{
+  "id": "auditoria",
+  "standard": "ISO 19011",
+  "organization": "Auditoría interna ficticia de SaaS",
+  "objective": "Obtener conclusiones trazables a criterios",
+  "controls": [
+    {
+      "id": "CTL-01",
+      "criterion": "Papeles de trabajo y hallazgo validado",
+      "action": "Revisar una muestra independiente",
+      "owner": "Responsable del proceso",
+      "evidence_id": "EV-01"
+    },
+    {
+      "id": "CTL-02",
+      "criterion": "Responsable aprueba y documenta la reevaluación",
+      "action": "Revisar la decisión y programar seguimiento",
+      "owner": "Comité de revisión",
+      "evidence_id": "EV-02"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-01",
+      "name": "papeles-auditoria",
+      "status": "verified",
+      "reviewer": "Revisor independiente simulado"
+    },
+    {
+      "id": "EV-02",
+      "name": "registro-seguimiento",
+      "status": "missing",
+      "reviewer": ""
+    }
+  ],
+  "risks": [
+    {
+      "id": "R-01",
+      "description": "Obtener conclusiones trazables a criterios — riesgo de incumplimiento del objetivo",
+      "likelihood": 3,
+      "impact": 5,
+      "residual_likelihood": 2,
+      "residual_impact": 3,
+      "control_id": "CTL-01"
+    }
+  ]
+}

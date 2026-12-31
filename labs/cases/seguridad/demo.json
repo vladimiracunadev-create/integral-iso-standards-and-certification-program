@@ -1,0 +1,47 @@
+{
+  "id": "seguridad",
+  "standard": "ISO/IEC 27001",
+  "organization": "AulaNube: plataforma educativa ficticia",
+  "objective": "Proteger resultados académicos y cuentas privilegiadas",
+  "controls": [
+    {
+      "id": "CTL-01",
+      "criterion": "Revisión de accesos en los últimos 30 días",
+      "action": "Revocar privilegios innecesarios",
+      "owner": "Responsable del proceso",
+      "evidence_id": "EV-01"
+    },
+    {
+      "id": "CTL-02",
+      "criterion": "Responsable aprueba y documenta la reevaluación",
+      "action": "Revisar la decisión y programar seguimiento",
+      "owner": "Comité de revisión",
+      "evidence_id": "EV-02"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-01",
+      "name": "acta-accesos",
+      "status": "verified",
+      "reviewer": "Revisor independiente simulado"
+    },
+    {
+      "id": "EV-02",
+      "name": "registro-seguimiento",
+      "status": "missing",
+      "reviewer": ""
+    }
+  ],
+  "risks": [
+    {
+      "id": "R-01",
+      "description": "Proteger resultados académicos y cuentas privilegiadas — riesgo de incumplimiento del objetivo",
+      "likelihood": 5,
+      "impact": 5,
+      "residual_likelihood": 2,
+      "residual_impact": 5,
+      "control_id": "CTL-01"
+    }
+  ]
+}

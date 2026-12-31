@@ -1,0 +1,47 @@
+{
+  "id": "gobierno",
+  "standard": "ISO/IEC 38500",
+  "organization": "DirectorioTech ficticio",
+  "objective": "Alinear inversión tecnológica con estrategia",
+  "controls": [
+    {
+      "id": "CTL-01",
+      "criterion": "Acta con criterios, decisión y seguimiento",
+      "action": "Evaluar alternativas y decidir en comité",
+      "owner": "Responsable del proceso",
+      "evidence_id": "EV-01"
+    },
+    {
+      "id": "CTL-02",
+      "criterion": "Responsable aprueba y documenta la reevaluación",
+      "action": "Revisar la decisión y programar seguimiento",
+      "owner": "Comité de revisión",
+      "evidence_id": "EV-02"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-01",
+      "name": "acta-directorio",
+      "status": "verified",
+      "reviewer": "Revisor independiente simulado"
+    },
+    {
+      "id": "EV-02",
+      "name": "registro-seguimiento",
+      "status": "missing",
+      "reviewer": ""
+    }
+  ],
+  "risks": [
+    {
+      "id": "R-01",
+      "description": "Alinear inversión tecnológica con estrategia — riesgo de incumplimiento del objetivo",
+      "likelihood": 3,
+      "impact": 5,
+      "residual_likelihood": 2,
+      "residual_impact": 3,
+      "control_id": "CTL-01"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "calidad",
+  "standard": "ISO 9001",
+  "organization": "ReportesSur ficticio",
+  "objective": "Reducir entregas defectuosas",
+  "controls": [
+    {
+      "id": "CTL-01",
+      "criterion": "Reporte de calidad y acción correctiva",
+      "action": "Definir controles y análisis de causa de defectos",
+      "owner": "Responsable del proceso",
+      "evidence_id": "EV-01"
+    },
+    {
+      "id": "CTL-02",
+      "criterion": "Responsable aprueba y documenta la reevaluación",
+      "action": "Revisar la decisión y programar seguimiento",
+      "owner": "Comité de revisión",
+      "evidence_id": "EV-02"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-01",
+      "name": "informe-calidad",
+      "status": "verified",
+      "reviewer": "Revisor independiente simulado"
+    },
+    {
+      "id": "EV-02",
+      "name": "registro-seguimiento",
+      "status": "missing",
+      "reviewer": ""
+    }
+  ],
+  "risks": [
+    {
+      "id": "R-01",
+      "description": "Reducir entregas defectuosas — riesgo de incumplimiento del objetivo",
+      "likelihood": 4,
+      "impact": 4,
+      "residual_likelihood": 2,
+      "residual_impact": 3,
+      "control_id": "CTL-01"
+    }
+  ]
+}
