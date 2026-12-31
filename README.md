@@ -1,17 +1,17 @@
 # Integral ISO Standards and Certification Program
 
-<!-- portada -->
-**Versión 0.1.0 · Actualizado 2026-12-31 · Índice general del programa**
-
----
-<!-- fin-portada -->
-
 [![Validación](https://github.com/vladimiracunadev-create/integral-iso-standards-and-certification-program/actions/workflows/validate.yml/badge.svg)](https://github.com/vladimiracunadev-create/integral-iso-standards-and-certification-program/actions/workflows/validate.yml)
 ![Versión](https://img.shields.io/badge/versi%C3%B3n-0.1.0-blue)
 ![Idioma](https://img.shields.io/badge/idioma-espa%C3%B1ol-informational)
 ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB)
 ![Dependencias](https://img.shields.io/badge/dependencias-0-brightgreen)
 ![Licencia](https://img.shields.io/badge/licencia-MIT-green)
+
+<!-- portada -->
+**Versión 0.1.0 · Actualizado 2026-12-31 · Índice general del programa**
+
+---
+<!-- fin-portada -->
 
 Programa de aprendizaje independiente, en español, para **interpretar, implementar, auditar y demostrar competencias** relacionadas con normas ISO, con énfasis en seguridad de la información, inteligencia artificial, arquitectura y servicios TI.
 
