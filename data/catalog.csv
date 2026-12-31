@@ -1,0 +1,159 @@
+﻿id,local_id,block_id,number,title,level,hours,status,path,previous,next
+C0001,B01-C01,B01,1,"Normalización, estándares y evaluación de conformidad",fundamentos,3,desarrollada-inicial,clases/B01/C0001.md,,C0002
+C0002,B01-C02,B01,2,Normas de requisitos frente a guías y modelos,fundamentos,3,planificada,,C0001,C0003
+C0003,B01-C03,B01,3,"Certificación de sistemas, productos y personas",fundamentos,3,planificada,,C0002,C0004
+C0004,B01-C04,B01,4,"Acreditación, alcance y verificación de credenciales",fundamentos,3,planificada,,C0003,C0005
+C0005,B01-C05,B01,5,Lectura del catálogo oficial y control de ediciones,fundamentos,3,planificada,,C0004,C0006
+C0006,B01-C06,B01,6,"Ética, propiedad intelectual y uso legítimo de normas",fundamentos,3,planificada,,C0005,C0007
+C0007,B01-C07,B01,7,Diagnóstico inicial y plan personal de certificación,fundamentos,3,planificada,,C0006,C0008
+C0008,B02-C01,B02,8,Arquitectura de un sistema de gestión y ciclo PDCA,fundamentos,3,desarrollada-inicial,clases/B02/C0008.md,C0007,C0009
+C0009,B02-C02,B02,9,"Contexto, partes interesadas y límites",fundamentos,3,planificada,,C0008,C0010
+C0010,B02-C03,B02,10,"Políticas, objetivos y responsabilidades",fundamentos,3,planificada,,C0009,C0011
+C0011,B02-C04,B02,11,Planificación basada en riesgos,fundamentos,3,planificada,,C0010,C0012
+C0012,B02-C05,B02,12,"Recursos, competencias y comunicación",fundamentos,3,planificada,,C0011,C0013
+C0013,B02-C06,B02,13,Información documentada y cambios,fundamentos,3,planificada,,C0012,C0014
+C0014,B02-C07,B02,14,Controles operacionales y proveedores,fundamentos,3,planificada,,C0013,C0015
+C0015,B02-C08,B02,15,Indicadores y revisión por dirección,fundamentos,3,planificada,,C0014,C0016
+C0016,B02-C09,B02,16,No conformidades y mejora continua,fundamentos,3,planificada,,C0015,C0017
+C0017,B02-C10,B02,17,Plan de implementación y gestión del cambio,fundamentos,3,planificada,,C0016,C0018
+C0018,B03-C01,B03,18,Principios y marco de gestión del riesgo,fundamentos,3,desarrollada-inicial,clases/B03/C0018.md,C0017,C0019
+C0019,B03-C02,B03,19,"Contexto, apetito, tolerancia y criterios",fundamentos,3,planificada,,C0018,C0020
+C0020,B03-C03,B03,20,Identificación de escenarios y causas,fundamentos,3,planificada,,C0019,C0021
+C0021,B03-C04,B03,21,Análisis cualitativo y matrices ordinales,fundamentos,3,planificada,,C0020,C0022
+C0022,B03-C05,B03,22,"Estimación cuantitativa, pérdida esperada e incertidumbre",fundamentos,3,planificada,,C0021,C0023
+C0023,B03-C06,B03,23,Evaluación y priorización,fundamentos,3,planificada,,C0022,C0024
+C0024,B03-C07,B03,24,"Tratamiento, riesgo residual y aceptación",fundamentos,3,planificada,,C0023,C0025
+C0025,B03-C08,B03,25,"Comunicación, consulta y seguimiento",fundamentos,3,planificada,,C0024,C0026
+C0026,B03-C09,B03,26,Gobernanza de riesgos y preparación Risk Manager,fundamentos,3,planificada,,C0025,C0027
+C0027,B04-C01,B04,27,SGSI y seguridad de la información,fundamentos,4,desarrollada-inicial,clases/B04/C0027.md,C0026,C0028
+C0028,B04-C02,B04,28,"Confidencialidad, integridad y disponibilidad",fundamentos,4,planificada,,C0027,C0029
+C0029,B04-C03,B04,29,Alcance del SGSI y activos,fundamentos,4,planificada,,C0028,C0030
+C0030,B04-C04,B04,30,Requisitos y partes interesadas,fundamentos,4,planificada,,C0029,C0031
+C0031,B04-C05,B04,31,"Liderazgo, políticas y objetivos",fundamentos,4,planificada,,C0030,C0032
+C0032,B04-C06,B04,32,Riesgo de seguridad y criterios de aceptación,fundamentos,4,planificada,,C0031,C0033
+C0033,B04-C07,B04,33,Tratamiento y declaración de aplicabilidad,fundamentos,4,planificada,,C0032,C0034
+C0034,B04-C08,B04,34,"Panorama de controles organizacionales, humanos, físicos y tecnológicos",fundamentos,4,planificada,,C0033,C0035
+C0035,B04-C09,B04,35,Evidencias y métricas del SGSI,fundamentos,4,planificada,,C0034,C0036
+C0036,B04-C10,B04,36,Preparación Foundation,fundamentos,4,planificada,,C0035,C0037
+C0037,B05-C01,B05,37,Diagnóstico de brechas y hoja de ruta,aplicacion-avanzada,4,desarrollada-inicial,clases/B05/C0037.md,C0036,C0038
+C0038,B05-C02,B05,38,Inventario y clasificación de activos,aplicacion-avanzada,4,planificada,,C0037,C0039
+C0039,B05-C03,B05,39,"Identidad, privilegios y revisión de accesos",aplicacion-avanzada,4,planificada,,C0038,C0040
+C0040,B05-C04,B05,40,"Registro, monitoreo y gestión de incidentes",aplicacion-avanzada,4,planificada,,C0039,C0041
+C0041,B05-C05,B05,41,Seguridad de desarrollo y cambios,aplicacion-avanzada,4,planificada,,C0040,C0042
+C0042,B05-C06,B05,42,"Proveedores, nube y contratos",aplicacion-avanzada,4,planificada,,C0041,C0043
+C0043,B05-C07,B05,43,"Continuidad técnica, recuperación y respaldos",aplicacion-avanzada,4,planificada,,C0042,C0044
+C0044,B05-C08,B05,44,Diseño de políticas y capacitación,aplicacion-avanzada,4,planificada,,C0043,C0045
+C0045,B05-C09,B05,45,"Evidencias, pruebas y métricas",aplicacion-avanzada,4,planificada,,C0044,C0046
+C0046,B05-C10,B05,46,Auditoría interna y revisión por dirección,aplicacion-avanzada,4,planificada,,C0045,C0047
+C0047,B05-C11,B05,47,Plan correctivo y preparación para certificación,aplicacion-avanzada,4,planificada,,C0046,C0048
+C0048,B05-C12,B05,48,Portafolio Lead Implementer,aplicacion-avanzada,4,planificada,,C0047,C0049
+C0049,B06-C01,B06,49,Métodos de evaluación de riesgo del SGSI,aplicacion-avanzada,4,desarrollada-inicial,clases/B06/C0049.md,C0048,C0050
+C0050,B06-C02,B06,50,"Amenazas, vulnerabilidades y consecuencias",aplicacion-avanzada,4,planificada,,C0049,C0051
+C0051,B06-C03,B06,51,Escenarios y cadenas de dependencia,aplicacion-avanzada,4,planificada,,C0050,C0052
+C0052,B06-C04,B06,52,Modelos de análisis y criterios,aplicacion-avanzada,4,planificada,,C0051,C0053
+C0053,B06-C05,B06,53,"Riesgo inherente, actual y residual",aplicacion-avanzada,4,planificada,,C0052,C0054
+C0054,B06-C06,B06,54,Validación de tratamientos y supuestos,aplicacion-avanzada,4,planificada,,C0053,C0055
+C0055,B06-C07,B06,55,Comunicación y registro de decisiones,aplicacion-avanzada,4,planificada,,C0054,C0056
+C0056,B06-C08,B06,56,Preparación Information Security Risk Manager,aplicacion-avanzada,4,planificada,,C0055,C0057
+C0057,B07-C01,B07,57,"Sistema de gestión de IA, alcance y roles",fundamentos,4,desarrollada-inicial,clases/B07/C0057.md,C0056,C0058
+C0058,B07-C02,B07,58,"Inventario, finalidad y uso previsto",fundamentos,4,planificada,,C0057,C0059
+C0059,B07-C03,B07,59,Contexto y responsabilidades de IA,fundamentos,4,planificada,,C0058,C0060
+C0060,B07-C04,B07,60,Política y objetivos de IA responsable,fundamentos,4,planificada,,C0059,C0061
+C0061,B07-C05,B07,61,Riesgos e impactos sobre personas y sociedad,fundamentos,4,planificada,,C0060,C0062
+C0062,B07-C06,B07,62,Gobernanza de datos y calidad de entradas,fundamentos,4,planificada,,C0061,C0063
+C0063,B07-C07,B07,63,"Ciclo de vida, supervisión y transparencia",fundamentos,4,planificada,,C0062,C0064
+C0064,B07-C08,B07,64,"Proveedores, uso y dependencias",fundamentos,4,planificada,,C0063,C0065
+C0065,B07-C09,B07,65,Preparación Foundation de IA,fundamentos,4,planificada,,C0064,C0066
+C0066,B08-C01,B08,66,Diagnóstico y plan de implementación SGIA,aplicacion-avanzada,4,desarrollada-inicial,clases/B08/C0066.md,C0065,C0067
+C0067,B08-C02,B08,67,Evaluación de impactos y grupos afectados,aplicacion-avanzada,4,planificada,,C0066,C0068
+C0068,B08-C03,B08,68,Riesgos de IA generativa y controles de uso,aplicacion-avanzada,4,planificada,,C0067,C0069
+C0069,B08-C04,B08,69,"Evaluación de datos, sesgos y representatividad",aplicacion-avanzada,4,planificada,,C0068,C0070
+C0070,B08-C05,B08,70,"Evaluación, robustez y criterios de aceptación",aplicacion-avanzada,4,planificada,,C0069,C0071
+C0071,B08-C06,B08,71,"Trazabilidad, versiones y documentación técnica",aplicacion-avanzada,4,planificada,,C0070,C0072
+C0072,B08-C07,B08,72,"Supervisión humana, escalamiento y reclamos",aplicacion-avanzada,4,planificada,,C0071,C0073
+C0073,B08-C08,B08,73,Monitoreo de desempeño y deriva,aplicacion-avanzada,4,planificada,,C0072,C0074
+C0074,B08-C09,B08,74,Gestión de cambios y retiro de modelos,aplicacion-avanzada,4,planificada,,C0073,C0075
+C0075,B08-C10,B08,75,Proveedores y evidencias,aplicacion-avanzada,4,planificada,,C0074,C0076
+C0076,B08-C11,B08,76,Auditoría y preparación Lead Implementer,aplicacion-avanzada,4,planificada,,C0075,C0077
+C0077,B08-C12,B08,77,Preparación Lead Auditor de IA,aplicacion-avanzada,4,planificada,,C0076,C0078
+C0078,B09-C01,B09,78,Sistema de gestión de privacidad y alcance,aplicacion-avanzada,4,desarrollada-inicial,clases/B09/C0078.md,C0077,C0079
+C0079,B09-C02,B09,79,Inventario de tratamientos y flujos de datos,aplicacion-avanzada,4,planificada,,C0078,C0080
+C0080,B09-C03,B09,80,"Roles, responsabilidades y terceros",aplicacion-avanzada,4,planificada,,C0079,C0081
+C0081,B09-C04,B09,81,"Finalidad, minimización y retención",aplicacion-avanzada,4,planificada,,C0080,C0082
+C0082,B09-C05,B09,82,Evaluación de riesgos de privacidad,aplicacion-avanzada,4,planificada,,C0081,C0083
+C0083,B09-C06,B09,83,"Derechos, solicitudes y registro de operaciones",aplicacion-avanzada,4,planificada,,C0082,C0084
+C0084,B09-C07,B09,84,"Diseño, controles y evidencias",aplicacion-avanzada,4,planificada,,C0083,C0085
+C0085,B09-C08,B09,85,Gestión de incidentes y proveedores,aplicacion-avanzada,4,planificada,,C0084,C0086
+C0086,B09-C09,B09,86,Auditoría y portafolio de privacidad,aplicacion-avanzada,4,planificada,,C0085,C0087
+C0087,B10-C01,B10,87,Sistema de gestión de servicios y valor,aplicacion-avanzada,4,desarrollada-inicial,clases/B10/C0087.md,C0086,C0088
+C0088,B10-C02,B10,88,Catálogo y acuerdos de nivel de servicio,aplicacion-avanzada,4,planificada,,C0087,C0089
+C0089,B10-C03,B10,89,Relación con usuarios y proveedores,aplicacion-avanzada,4,planificada,,C0088,C0090
+C0090,B10-C04,B10,90,Gestión de incidentes y solicitudes,aplicacion-avanzada,4,planificada,,C0089,C0091
+C0091,B10-C05,B10,91,Problemas y análisis de causa,aplicacion-avanzada,4,planificada,,C0090,C0092
+C0092,B10-C06,B10,92,"Cambios, releases y configuración",aplicacion-avanzada,4,planificada,,C0091,C0093
+C0093,B10-C07,B10,93,"Capacidad, disponibilidad y continuidad",aplicacion-avanzada,4,planificada,,C0092,C0094
+C0094,B10-C08,B10,94,Seguridad y medición de servicios,aplicacion-avanzada,4,planificada,,C0093,C0095
+C0095,B10-C09,B10,95,Mejora del servicio,aplicacion-avanzada,4,planificada,,C0094,C0096
+C0096,B10-C10,B10,96,Preparación Foundation y Lead Implementer,aplicacion-avanzada,4,planificada,,C0095,C0097
+C0097,B11-C01,B11,97,Sistema de gestión de continuidad,aplicacion-avanzada,4,desarrollada-inicial,clases/B11/C0097.md,C0096,C0098
+C0098,B11-C02,B11,98,Análisis de impacto al negocio y dependencias,aplicacion-avanzada,4,planificada,,C0097,C0099
+C0099,B11-C03,B11,99,Objetivos de recuperación RTO y RPO,aplicacion-avanzada,4,planificada,,C0098,C0100
+C0100,B11-C04,B11,100,Estrategias de continuidad y recursos,aplicacion-avanzada,4,planificada,,C0099,C0101
+C0101,B11-C05,B11,101,Planes y comunicación de crisis,aplicacion-avanzada,4,planificada,,C0100,C0102
+C0102,B11-C06,B11,102,Pruebas de recuperación y ejercicios de mesa,aplicacion-avanzada,4,planificada,,C0101,C0103
+C0103,B11-C07,B11,103,Evaluación de resultados y mejora,aplicacion-avanzada,4,planificada,,C0102,C0104
+C0104,B11-C08,B11,104,Proveedores críticos y continuidad,aplicacion-avanzada,4,planificada,,C0103,C0105
+C0105,B11-C09,B11,105,Preparación profesional en continuidad,aplicacion-avanzada,4,planificada,,C0104,C0106
+C0106,B12-C01,B12,106,Gobernanza frente a gestión tecnológica,aplicacion-avanzada,4,desarrollada-inicial,clases/B12/C0106.md,C0105,C0107
+C0107,B12-C02,B12,107,Principios y responsabilidad de órganos de gobierno,aplicacion-avanzada,4,planificada,,C0106,C0108
+C0108,B12-C03,B12,108,"Evaluar, dirigir y monitorizar",aplicacion-avanzada,4,planificada,,C0107,C0109
+C0109,B12-C04,B12,109,Alineamiento estrategia-negocio-TI,aplicacion-avanzada,4,planificada,,C0108,C0110
+C0110,B12-C05,B12,110,Decisiones de inversión y oportunidades,aplicacion-avanzada,4,planificada,,C0109,C0111
+C0111,B12-C06,B12,111,"Riesgos, cumplimiento y rendición de cuentas",aplicacion-avanzada,4,planificada,,C0110,C0112
+C0112,B12-C07,B12,112,"Indicadores, comités y portafolio",aplicacion-avanzada,4,planificada,,C0111,C0113
+C0113,B12-C08,B12,113,Preparación IT Governance Manager,aplicacion-avanzada,4,planificada,,C0112,C0114
+C0114,B13-C01,B13,114,Sistema de gestión de calidad y enfoque por procesos,aplicacion-avanzada,4,desarrollada-inicial,clases/B13/C0114.md,C0113,C0115
+C0115,B13-C02,B13,115,"Clientes, partes interesadas y alcance",aplicacion-avanzada,4,planificada,,C0114,C0116
+C0116,B13-C03,B13,116,Liderazgo y objetivos de calidad,aplicacion-avanzada,4,planificada,,C0115,C0117
+C0117,B13-C04,B13,117,"Riesgos, oportunidades y planificación",aplicacion-avanzada,4,planificada,,C0116,C0118
+C0118,B13-C05,B13,118,Competencias e información documentada,aplicacion-avanzada,4,planificada,,C0117,C0119
+C0119,B13-C06,B13,119,"Diseño, operación y provisión",aplicacion-avanzada,4,planificada,,C0118,C0120
+C0120,B13-C07,B13,120,Control de proveedores y salidas no conformes,aplicacion-avanzada,4,planificada,,C0119,C0121
+C0121,B13-C08,B13,121,"Medición, indicadores y satisfacción",aplicacion-avanzada,4,planificada,,C0120,C0122
+C0122,B13-C09,B13,122,Acción correctiva y mejora,aplicacion-avanzada,4,planificada,,C0121,C0123
+C0123,B13-C10,B13,123,Gestión de transición desde la edición 2015,aplicacion-avanzada,4,planificada,,C0122,C0124
+C0124,B13-C11,B13,124,Preparación auditor e implementador de calidad,aplicacion-avanzada,4,planificada,,C0123,C0125
+C0125,B14-C01,B14,125,Modelo de calidad de producto y su propósito,aplicacion-avanzada,4,desarrollada-inicial,clases/B14/C0125.md,C0124,C0126
+C0126,B14-C02,B14,126,Requisitos funcionales y atributos de calidad,aplicacion-avanzada,4,planificada,,C0125,C0127
+C0127,B14-C03,B14,127,Medición de eficacia y rendimiento,aplicacion-avanzada,4,planificada,,C0126,C0128
+C0128,B14-C04,B14,128,Compatibilidad e interacción con usuarios,aplicacion-avanzada,4,planificada,,C0127,C0129
+C0129,B14-C05,B14,129,"Fiabilidad, seguridad y mantenibilidad",aplicacion-avanzada,4,planificada,,C0128,C0130
+C0130,B14-C06,B14,130,Flexibilidad y seguridad operacional según contexto,aplicacion-avanzada,4,planificada,,C0129,C0131
+C0131,B14-C07,B14,131,Escenarios medibles de arquitectura,aplicacion-avanzada,4,planificada,,C0130,C0132
+C0132,B14-C08,B14,132,Diseño de evaluación y criterios de aceptación,aplicacion-avanzada,4,planificada,,C0131,C0133
+C0133,B14-C09,B14,133,"Pruebas, trazabilidad y portafolio de calidad",aplicacion-avanzada,4,planificada,,C0132,C0134
+C0134,B15-C01,B15,134,"Fundamentos, principios e independencia de auditoría",aplicacion-avanzada,4,desarrollada-inicial,clases/B15/C0134.md,C0133,C0135
+C0135,B15-C02,B15,135,Tipos de auditoría y límites de competencia,aplicacion-avanzada,4,planificada,,C0134,C0136
+C0136,B15-C03,B15,136,Programa de auditoría basado en riesgos,aplicacion-avanzada,4,planificada,,C0135,C0137
+C0137,B15-C04,B15,137,"Objetivos, alcance, criterios y plan de auditoría",aplicacion-avanzada,4,planificada,,C0136,C0138
+C0138,B15-C05,B15,138,Revisión documental y muestreo,aplicacion-avanzada,4,planificada,,C0137,C0139
+C0139,B15-C06,B15,139,"Entrevistas, observación y evidencias",aplicacion-avanzada,4,planificada,,C0138,C0140
+C0140,B15-C07,B15,140,Trazabilidad y papeles de trabajo,aplicacion-avanzada,4,planificada,,C0139,C0141
+C0141,B15-C08,B15,141,Hallazgos y no conformidades,aplicacion-avanzada,4,planificada,,C0140,C0142
+C0142,B15-C09,B15,142,Reunión de apertura y cierre,aplicacion-avanzada,4,planificada,,C0141,C0143
+C0143,B15-C10,B15,143,Informe y seguimiento de acciones,aplicacion-avanzada,4,planificada,,C0142,C0144
+C0144,B15-C11,B15,144,Competencias del auditor y gestión de equipo,aplicacion-avanzada,4,planificada,,C0143,C0145
+C0145,B15-C12,B15,145,Simulación auditor interno,aplicacion-avanzada,4,planificada,,C0144,C0146
+C0146,B15-C13,B15,146,Simulación auditor líder y revisión independiente,aplicacion-avanzada,4,planificada,,C0145,C0147
+C0147,B16-C01,B16,147,Arquitectura de sistema de gestión integrado,aplicacion-avanzada,4,desarrollada-inicial,clases/B16/C0147.md,C0146,C0148
+C0148,B16-C02,B16,148,"Mapa de requisitos, controles y evidencias compartidas",aplicacion-avanzada,4,planificada,,C0147,C0149
+C0149,B16-C03,B16,149,Métricas integradas y revisión por dirección,aplicacion-avanzada,4,planificada,,C0148,C0150
+C0150,B16-C04,B16,150,Compliance as Code y trazabilidad Git,aplicacion-avanzada,4,planificada,,C0149,C0151
+C0151,B16-C05,B16,151,Herramientas GRC y modelos de datos,aplicacion-avanzada,4,planificada,,C0150,C0152
+C0152,B16-C06,B16,152,Agentes IA con revisión humana y protección de evidencias,aplicacion-avanzada,4,planificada,,C0151,C0153
+C0153,B16-C07,B16,153,Caso empresa SaaS de extremo a extremo,aplicacion-avanzada,4,planificada,,C0152,C0154
+C0154,B16-C08,B16,154,Caso institución pública con datos y servicios,aplicacion-avanzada,4,planificada,,C0153,C0155
+C0155,B16-C09,B16,155,Caso empresa de IA de extremo a extremo,aplicacion-avanzada,4,planificada,,C0154,C0156
+C0156,B16-C10,B16,156,Preparación de examen y plan de estudio por brechas,aplicacion-avanzada,4,planificada,,C0155,C0157
+C0157,B16-C11,B16,157,Portafolio de experiencia y requisitos de elegibilidad,aplicacion-avanzada,4,planificada,,C0156,C0158
+C0158,B16-C12,B16,158,"Presentación ejecutiva, revisión independiente y mantenimiento de credenciales",aplicacion-avanzada,4,planificada,,C0157,

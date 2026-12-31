@@ -1,0 +1,20 @@
+name: Fuente desactualizada
+description: Una norma, edición, enmienda o esquema cambió
+labels: [fuente]
+body:
+  - type: input
+    id: norma
+    attributes: {label: Norma o esquema, placeholder: "ISO/IEC 27001"}
+    validations: {required: true}
+  - type: input
+    id: url
+    attributes: {label: URL oficial}
+    validations: {required: true}
+  - type: input
+    id: fecha
+    attributes: {label: Fecha de consulta}
+    validations: {required: true}
+  - type: textarea
+    id: cambio
+    attributes: {label: Qué cambió y qué documentos del programa afecta}
+    validations: {required: true}

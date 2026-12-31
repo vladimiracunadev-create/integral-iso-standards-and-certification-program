@@ -27,5 +27,10 @@ def validate():
         for link in re.findall(r"\[[^\]]*\]\(([^)]+)\)",f.read_text(encoding="utf-8")):
             if "://" not in link and not link.startswith("#"):
                 assert (f.parent/link.split("#")[0]).exists(),(f,link)
+    required=["README.md","AGENTS.md","SECURITY.md","SUPPORT.md","CODE_OF_CONDUCT.md","CONTRIBUTING.md","ROADMAP.md","INSTALL.md","CITATION.cff","TRADEMARKS.md","THIRD_PARTY_NOTICES.md","LICENSE-CONTENT.md","LICENSING_AUDIT.md","DATA_LICENSES.md","CHANGELOG.md","LICENSE","MALLA.md","PROMPT-MAESTRO.md",
+      "docs/EMPIEZA-AQUI.md","docs/ALCANCE.md","docs/PROGRAMA.md","docs/ARQUITECTURA.md","docs/COMPETENCIAS.md","docs/ESTANDARES-DE-EVIDENCIA.md","docs/ETICA.md","docs/VALIDACION.md","docs/GUIA-DEL-ESTUDIANTE.md","docs/GUIA-DEL-FORMADOR.md","docs/PREGUNTAS-FRECUENTES.md","docs/METODOLOGIA.md","docs/GLOSARIO.md","docs/RUTAS.md","docs/FUENTES.md","docs/REPOSITORIOS.md","docs/CATALOGO.md","docs/GOBERNANZA-CURRICULAR.md","docs/HOJA-DE-RUTA.md","docs/LICENCIAS.md","docs/INTEGRACION-ECOSISTEMA.md",
+      "viewer/index.html","viewer/app.js","viewer/style.css","viewer/catalog.js","data/catalog.json","data/catalog.csv","data/glossary.csv",".github/workflows/validate.yml",".github/workflows/pages.yml",".github/pull_request_template.md"]
+    for r in required: assert (R/r).is_file(),("falta",r)
+    for b in blocks: assert (R/f"clases/{b['id']}/README.md").is_file(),("falta índice",b["id"])
     print(f"Validado: {len(blocks)} bloques, {len(nums)} clases, {len(paths)} iniciales, {len(questions)} preguntas")
 if __name__=="__main__":validate()

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Riesgo de seguridad (privado)
+    url: https://github.com/vladimiracunadev-create/integral-iso-standards-and-certification-program/security/advisories/new
+    about: Reporta de forma privada un riesgo de seguridad o de contenido peligroso.
+  - name: Documentación y rutas
+    url: https://github.com/vladimiracunadev-create/integral-iso-standards-and-certification-program/blob/main/docs/EMPIEZA-AQUI.md
+    about: Antes de abrir un issue, revisa Empieza aquí y las preguntas frecuentes.
