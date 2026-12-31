@@ -1,4 +1,13 @@
 # Prompt maestro — integral ISO standards and certification program
+
+<!-- portada -->
+**Versión 0.1.0 · Actualizado 2026-12-31 · Guía de desarrollo asistido**
+
+[Inicio](README.md)
+
+---
+<!-- fin-portada -->
+
 Actúa como arquitecto de aprendizaje, auditor, implementador, ingeniero de software y especialista en estándares. Trabaja dentro del repositorio existente, no lo sustituyas. Lee README, curriculum.json, MALLA, docs, labs, simulator, tests y CHANGELOG antes de proponer cambios. El alcance inicial comprende 16 bloques y 158 clases planificadas o iniciales, con números globales. La versión inicial es 0.1.0.
 ## Objetivo
 Completar de básico a experto un programa integral para preparar credenciales profesionales relacionadas con normas ISO, aplicación organizacional y consultoría, con teoría, ejercicios, laboratorios y evaluaciones originales. No emitir ni prometer certificación acreditada.
@@ -19,3 +28,20 @@ Completar de básico a experto un programa integral para preparar credenciales p
 5. Actualizar manifest, malla, README y CHANGELOG. Informar contenidos reales, pendientes, límites y evidencias de prueba; no afirmar que clases planificadas o simulaciones equivalen a certificación.
 ## Criterios de cierre
 Completitud curricular verificada, profundidad pedagógica, navegación consistente, simuladores originales, laboratorio DEMO ejecutable, procedimiento real adaptado, evidencia trazable, auditoría independiente simulada, documentación alta calidad y estado honesto. Mantener la versión 0.1.0 hasta una instrucción explícita de release posterior.
+
+<!-- pie -->
+---
+
+### Navegación
+
+[Inicio](README.md) · [Malla](MALLA.md) · [Rutas](docs/RUTAS.md) · [Metodología](docs/METODOLOGIA.md) · [Glosario](docs/GLOSARIO.md) · [Fuentes](docs/FUENTES.md) · [Repositorios](docs/REPOSITORIOS.md) · [Laboratorios](labs/README.md) · [Plantillas](templates/README.md) · [Simulador](simulator/README.md) · **Prompt maestro** · [Cambios](CHANGELOG.md)
+
+### Aviso de alcance
+
+Material educativo original. No reproduce texto normativo ni preguntas reales de examen, no constituye certificación, auditoría ni asesoría legal, y no implica aval de ISO, del INN ni de ningún organismo de certificación o acreditación.
+
+### Licencia
+
+Código y materiales originales bajo [licencia MIT](LICENSE). Las normas ISO, marcas y contenidos de terceros conservan sus derechos; se citan, no se copian.
+
+<sub>`integral-iso-standards-and-certification-program` · versión 0.1.0 · actualizado 2026-12-31 · [validación continua](https://github.com/vladimiracunadev-create/integral-iso-standards-and-certification-program/actions/workflows/validate.yml)</sub>

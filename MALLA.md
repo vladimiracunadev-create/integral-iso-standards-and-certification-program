@@ -1,5 +1,13 @@
 # Malla curricular
 
+<!-- portada -->
+**Versión 0.1.0 · Actualizado 2026-12-31 · 16 bloques · 158 clases**
+
+[Inicio](README.md)
+
+---
+<!-- fin-portada -->
+
 **16 bloques · 158 clases previstas · 16 clases iniciales desarrolladas · 606 horas estimadas.**
 La numeración es global y consecutiva; los bloques tienen tamaños variables. Las clases planificadas no se presentan como contenido desarrollado.
 
@@ -240,3 +248,20 @@ Referencia: GRC / ISO / esquemas de personas
 - **0156.** Preparación de examen y plan de estudio por brechas — planificada
 - **0157.** Portafolio de experiencia y requisitos de elegibilidad — planificada
 - **0158.** Presentación ejecutiva, revisión independiente y mantenimiento de credenciales — planificada
+
+<!-- pie -->
+---
+
+### Navegación
+
+[Inicio](README.md) · **Malla** · [Rutas](docs/RUTAS.md) · [Metodología](docs/METODOLOGIA.md) · [Glosario](docs/GLOSARIO.md) · [Fuentes](docs/FUENTES.md) · [Repositorios](docs/REPOSITORIOS.md) · [Laboratorios](labs/README.md) · [Plantillas](templates/README.md) · [Simulador](simulator/README.md) · [Prompt maestro](PROMPT-MAESTRO.md) · [Cambios](CHANGELOG.md)
+
+### Aviso de alcance
+
+Material educativo original. No reproduce texto normativo ni preguntas reales de examen, no constituye certificación, auditoría ni asesoría legal, y no implica aval de ISO, del INN ni de ningún organismo de certificación o acreditación.
+
+### Licencia
+
+Código y materiales originales bajo [licencia MIT](LICENSE). Las normas ISO, marcas y contenidos de terceros conservan sus derechos; se citan, no se copian.
+
+<sub>`integral-iso-standards-and-certification-program` · versión 0.1.0 · actualizado 2026-12-31 · [validación continua](https://github.com/vladimiracunadev-create/integral-iso-standards-and-certification-program/actions/workflows/validate.yml)</sub>

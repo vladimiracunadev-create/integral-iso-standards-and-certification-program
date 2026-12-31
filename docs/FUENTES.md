@@ -1,5 +1,13 @@
 # Fuentes y vigilancia de vigencia
 
+<!-- portada -->
+**Versión 0.1.0 · Actualizado 2026-12-31 · Consulta de catálogo 2026-12-31**
+
+[Inicio](../README.md) › [Documentación](README.md)
+
+---
+<!-- fin-portada -->
+
 Consulta de catálogo: 2026-12-31. Se verificaron las fichas públicas, no el texto completo de pago. Las referencias son puntos de partida; obtener ediciones y enmiendas autorizadas antes de una auditoría real.
 
 | Referencia | Enlace | Alcance |
@@ -25,3 +33,20 @@ Consulta de catálogo: 2026-12-31. Se verificaron las fichas públicas, no el te
 | PECB Governance 38500 | https://pecb.com/es/education-and-certification-for-individuals/iso-iec-38500 | Ejemplo credencial personas |
 
 En Chile, consultar el catálogo del INN y al organismo certificador para adopciones NCh, idioma, alcance y transición. No asumir equivalencias ni vigencia de credenciales.
+
+<!-- pie -->
+---
+
+### Navegación
+
+[Inicio](../README.md) · [Malla](../MALLA.md) · [Rutas](RUTAS.md) · [Metodología](METODOLOGIA.md) · [Glosario](GLOSARIO.md) · **Fuentes** · [Repositorios](REPOSITORIOS.md) · [Laboratorios](../labs/README.md) · [Plantillas](../templates/README.md) · [Simulador](../simulator/README.md) · [Prompt maestro](../PROMPT-MAESTRO.md) · [Cambios](../CHANGELOG.md)
+
+### Aviso de alcance
+
+Material educativo original. No reproduce texto normativo ni preguntas reales de examen, no constituye certificación, auditoría ni asesoría legal, y no implica aval de ISO, del INN ni de ningún organismo de certificación o acreditación.
+
+### Licencia
+
+Código y materiales originales bajo [licencia MIT](../LICENSE). Las normas ISO, marcas y contenidos de terceros conservan sus derechos; se citan, no se copian.
+
+<sub>`integral-iso-standards-and-certification-program` · versión 0.1.0 · actualizado 2026-12-31 · [validación continua](https://github.com/vladimiracunadev-create/integral-iso-standards-and-certification-program/actions/workflows/validate.yml)</sub>

@@ -1,4 +1,13 @@
 # Glosario bilingüe
+
+<!-- portada -->
+**Versión 0.1.0 · Actualizado 2026-12-31 · 23 voces ES/EN**
+
+[Inicio](../README.md) › [Documentación](README.md)
+
+---
+<!-- fin-portada -->
+
 | Término | Explicación sencilla | Definición de trabajo |
 |---|---|---|
 | Acreditación / accreditation | Reconoce competencia de quien evalúa | Reconocimiento formal del organismo de evaluación en un alcance determinado. |
@@ -24,3 +33,20 @@
 | GRC | Gobierno, riesgo y cumplimiento | Gestión coordinada de decisiones, riesgos y obligaciones. |
 | RACI | Mapa de responsabilidades | Roles responsable, aprobador, consultado e informado. |
 | Gap analysis | Diagnóstico de brechas | Comparación documentada entre estado actual y objetivo. |
+
+<!-- pie -->
+---
+
+### Navegación
+
+[Inicio](../README.md) · [Malla](../MALLA.md) · [Rutas](RUTAS.md) · [Metodología](METODOLOGIA.md) · **Glosario** · [Fuentes](FUENTES.md) · [Repositorios](REPOSITORIOS.md) · [Laboratorios](../labs/README.md) · [Plantillas](../templates/README.md) · [Simulador](../simulator/README.md) · [Prompt maestro](../PROMPT-MAESTRO.md) · [Cambios](../CHANGELOG.md)
+
+### Aviso de alcance
+
+Material educativo original. No reproduce texto normativo ni preguntas reales de examen, no constituye certificación, auditoría ni asesoría legal, y no implica aval de ISO, del INN ni de ningún organismo de certificación o acreditación.
+
+### Licencia
+
+Código y materiales originales bajo [licencia MIT](../LICENSE). Las normas ISO, marcas y contenidos de terceros conservan sus derechos; se citan, no se copian.
+
+<sub>`integral-iso-standards-and-certification-program` · versión 0.1.0 · actualizado 2026-12-31 · [validación continua](https://github.com/vladimiracunadev-create/integral-iso-standards-and-certification-program/actions/workflows/validate.yml)</sub>

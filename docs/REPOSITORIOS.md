@@ -1,4 +1,13 @@
 # Laboratorio con proyectos externos
+
+<!-- portada -->
+**Versión 0.1.0 · Actualizado 2026-12-31 · 10 proyectos externos observados**
+
+[Inicio](../README.md) › [Documentación](README.md)
+
+---
+<!-- fin-portada -->
+
 Consulta de actividad: 2026-12-31. Revisar licencia, historial, dependencias y alcance de cada edición antes de copiar código. No se incluyen copias de terceros.
 
 | Proyecto original | Último commit observado | Aplicación |
@@ -21,3 +30,20 @@ Consulta de actividad: 2026-12-31. Revisar licencia, historial, dependencias y a
 4. Exportar un artefacto y validar trazabilidad contra el caso del programa.
 5. Anotar diferencias entre edición comunitaria y comercial; registrar versión y limitaciones.
 6. Evaluar privacidad, seguridad y licencia antes de cualquier uso real.
+
+<!-- pie -->
+---
+
+### Navegación
+
+[Inicio](../README.md) · [Malla](../MALLA.md) · [Rutas](RUTAS.md) · [Metodología](METODOLOGIA.md) · [Glosario](GLOSARIO.md) · [Fuentes](FUENTES.md) · **Repositorios** · [Laboratorios](../labs/README.md) · [Plantillas](../templates/README.md) · [Simulador](../simulator/README.md) · [Prompt maestro](../PROMPT-MAESTRO.md) · [Cambios](../CHANGELOG.md)
+
+### Aviso de alcance
+
+Material educativo original. No reproduce texto normativo ni preguntas reales de examen, no constituye certificación, auditoría ni asesoría legal, y no implica aval de ISO, del INN ni de ningún organismo de certificación o acreditación.
+
+### Licencia
+
+Código y materiales originales bajo [licencia MIT](../LICENSE). Las normas ISO, marcas y contenidos de terceros conservan sus derechos; se citan, no se copian.
+
+<sub>`integral-iso-standards-and-certification-program` · versión 0.1.0 · actualizado 2026-12-31 · [validación continua](https://github.com/vladimiracunadev-create/integral-iso-standards-and-certification-program/actions/workflows/validate.yml)</sub>
